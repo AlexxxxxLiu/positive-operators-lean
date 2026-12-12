@@ -1,0 +1,109 @@
+Work25 | PositiveInvariantSubspace.LJW | 2026-12-12 | PASS
+
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)
+Unchanged: theorem common_graded_powers : CommonGradedPowersTarget := by at line 15432
+Unchanged: theorem common_formal_series : CommonFormalSeriesTarget := by at line 16604
+Original source zip: 9dc7611a4b63d71febf5d5e5498197f83dee6528d0194298baa83b9a19ae4d3c
+Unchanged Targets.lean: 54472d8924cb701c65e260c67b6a7a7df6897dc3f0d8435cb160b58709fda776
+Changed split files: 84 of 90 in the original LJW graph
+Merged: 82 + standalone: 8 ; audit modules: 21
+Excluded from original LJW graph: ['RawSigns', 'SeparatorSeed', 'SeparatorUniform']
+Aggregate SHA256: 4281614318e334115d061c7e35b769e4a855777a82f7cb3e11cdbf48e717bf35
+mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679
+banLat 30589869a9000501f8381be64067356cc6a97af4
+Compiled PositiveInvariantSubspace/LJW.olean SHA256: 0fa394fa722520ea8a0ba41a9b4965680884ef56fd1b9a599cd020e326195aa0
+
+$ lake build PositiveInvariantSubspace.BipartiteBand PositiveInvariantSubspace.LJW
+⚠ [9086/9086] Built PositiveInvariantSubspace.LJW (181s)
+Build completed successfully (9086 jobs).
+Warnings in build log (including replayed warnings): 361. Full output in logs/certbuild.log.
+
+$ lake env lean scripts/check_ljw_release.lean
+common_graded_powers : CommonGradedPowersTarget
+common_formal_series : CommonFormalSeriesTarget
+'PositiveInvariantSubspace.LJW.common_graded_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositiveInvariantSubspace.LJW.common_formal_series' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+$ lake env lean scripts/check_ljw_draft_axioms.lean
+LJW axiom audit: 2677 declarations.
+
+$ lake env lean scripts/check_bipartite_band_axioms.lean
+instBanachLatticeLp
+'PositiveInvariantSubspace.companion_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositiveInvariantSubspace.two_copies_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositiveInvariantSubspace.exists_stages' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositiveInvariantSubspace.limit_quasinilpotent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositiveInvariantSubspace.limit_cyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositiveInvariantSubspace.Atomic.cycle_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositiveInvariantSubspace.constructedOperator_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositiveInvariantSubspace.positive_cyclic_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositiveInvariantSubspace.real_restriction_corollary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositiveInvariantSubspace.invariant_subspace_counterexamples' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositiveInvariantSubspace.positive_transitive_bipartite_contraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositiveInvariantSubspace.positive_square_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositiveInvariantSubspace.positive_transitive_bipartite_order_contraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositiveInvariantSubspace.positive_real_square_band_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositiveInvariantSubspace.realEvenBand_nontrivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked 1027 declarations in 12 project modules.
+
+$ lake env lean --run scripts/replay_work25.lean
+PositiveInvariantSubspace.Basic  60
+PositiveInvariantSubspace.Finite  140
+PositiveInvariantSubspace.Step  231
+Generated helper outside replay (unsafe=false, partial=true): _private.PositiveInvariantSubspace.Levels.0.PositiveInvariantSubspace.seed._unsafe_rec
+Generated helper outside replay (unsafe=false, partial=true): PositiveInvariantSubspace.intervalAt._unsafe_rec
+Generated helper outside replay (unsafe=false, partial=true): PositiveInvariantSubspace.dim._unsafe_rec
+PositiveInvariantSubspace.Levels  265
+Generated helper outside replay (unsafe=false, partial=true): PositiveInvariantSubspace.iterAlpha._unsafe_rec
+PositiveInvariantSubspace.Limit  60
+Generated helper outside replay (unsafe=false, partial=true): PositiveInvariantSubspace.iterInclusion._unsafe_rec
+Generated helper outside replay (unsafe=false, partial=true): PositiveInvariantSubspace.wordMap._unsafe_rec
+PositiveInvariantSubspace.Cyclicity  88
+PositiveInvariantSubspace.Background  82
+PositiveInvariantSubspace  8
+PositiveInvariantSubspace.BipartiteLimit  39
+PositiveInvariantSubspace.BipartiteOrder  28
+PositiveInvariantSubspace.BipartiteSquare  4
+PositiveInvariantSubspace.BipartiteBand  22
+Generated helper outside replay (unsafe=false, partial=true): PositiveInvariantSubspace.LJW.chainState._unsafe_rec
+PositiveInvariantSubspace.LJW.ChainCore  49
+PositiveInvariantSubspace.LJW.Consequences  8
+PositiveInvariantSubspace.LJW.FiniteTransfer  20
+PositiveInvariantSubspace.LJW.InfiniteReach  18
+PositiveInvariantSubspace.LJW.ReachMass  10
+PositiveInvariantSubspace.LJW.SeriesBounds  10
+PositiveInvariantSubspace.LJW.Targets  69
+PositiveInvariantSubspace.LJW.WeightedEndpoint  50
+Generated helper outside replay (unsafe=false, partial=true): PositiveInvariantSubspace.LJW.reachFraction._unsafe_rec
+Generated helper outside replay (unsafe=false, partial=true): PositiveInvariantSubspace.LJW.towerDim._unsafe_rec
+Generated helper outside replay (unsafe=false, partial=true): PositiveInvariantSubspace.LJW.powerDimSeq._unsafe_rec
+Generated helper outside replay (unsafe=false, partial=true): PositiveInvariantSubspace.LJW.powerNodes._unsafe_rec
+Generated helper outside replay (unsafe=false, partial=true): PositiveInvariantSubspace.LJW.CopyWord._unsafe_rec
+Generated helper outside replay (unsafe=false, partial=true): PositiveInvariantSubspace.LJW.waitingHalf._unsafe_rec
+Generated helper outside replay (unsafe=false, partial=true): PositiveInvariantSubspace.LJW.patchTarget._unsafe_rec
+Generated helper outside replay (unsafe=false, partial=true): PositiveInvariantSubspace.LJW.descendant._unsafe_rec
+Generated helper outside replay (unsafe=false, partial=true): PositiveInvariantSubspace.LJW.rawAscend._unsafe_rec
+Generated helper outside replay (unsafe=false, partial=true): PositiveInvariantSubspace.LJW.formalNodes._unsafe_rec
+Generated helper outside replay (unsafe=false, partial=true): PositiveInvariantSubspace.LJW.jetLeftInverse._unsafe_rec
+Generated helper outside replay (unsafe=false, partial=true): PositiveInvariantSubspace.LJW.rawIter._unsafe_rec
+Generated helper outside replay (unsafe=false, partial=true): PositiveInvariantSubspace.LJW.towerCell._unsafe_rec
+Generated helper outside replay (unsafe=false, partial=true): PositiveInvariantSubspace.LJW.rawDown._unsafe_rec
+Generated helper outside replay (unsafe=false, partial=true): PositiveInvariantSubspace.LJW.jetUnitRoot._unsafe_rec
+PositiveInvariantSubspace.LJW  2443
+Kernel accepted PositiveInvariantSubspace.LJW.common_graded_powers
+Kernel accepted PositiveInvariantSubspace.LJW.common_formal_series
+Compiler-generated helpers outside replay: 22
+Kernel replay OK: 3682 declarations in 21 project modules.
+
+All four checks completed successfully. The LJW audit caches the module-name array.
+Full axiom scan: 3704 project declarations, including generated helpers.
+The project was built using the aggregate LJW module. The split-source reference was not built independently.

@@ -1,0 +1,25 @@
+instBanachLatticeLp
+'PositiveInvariantSubspace.companion_polynomial' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositiveInvariantSubspace.two_copies_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositiveInvariantSubspace.exists_stages' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositiveInvariantSubspace.limit_quasinilpotent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositiveInvariantSubspace.limit_cyclic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositiveInvariantSubspace.Atomic.cycle_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositiveInvariantSubspace.constructedOperator_spec' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositiveInvariantSubspace.positive_cyclic_contraction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositiveInvariantSubspace.real_restriction_corollary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositiveInvariantSubspace.invariant_subspace_counterexamples' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositiveInvariantSubspace.positive_transitive_bipartite_contraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositiveInvariantSubspace.positive_square_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositiveInvariantSubspace.positive_transitive_bipartite_order_contraction' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositiveInvariantSubspace.positive_real_square_band_counterexample' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'PositiveInvariantSubspace.realEvenBand_nontrivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checked 1027 declarations in 12 project modules.

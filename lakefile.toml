@@ -1,0 +1,20 @@
+name = "positiveInvariantSubspace"
+version = "0.1.0"
+defaultTargets = ["PositiveInvariantSubspace"]
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "56a005855ea17e0b0958f73ec801ae140b0a1679"
+
+[[require]]
+name = "banLat"
+git = "https://github.com/davidmunozlahoz/banlat.git"
+rev = "30589869a9000501f8381be64067356cc6a97af4"
+
+[[lean_lib]]
+name = "PositiveInvariantSubspace"
+allowNonModules = true

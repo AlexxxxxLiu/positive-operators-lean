@@ -1,0 +1,4 @@
+common_graded_powers : CommonGradedPowersTarget
+common_formal_series : CommonFormalSeriesTarget
+'PositiveInvariantSubspace.LJW.common_graded_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PositiveInvariantSubspace.LJW.common_formal_series' depends on axioms: [propext, Classical.choice, Quot.sound]

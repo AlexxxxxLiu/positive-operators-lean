@@ -1,0 +1,12 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+Lake version 5.0.0-src+eb6cafb (Lean version 4.35.0)
+Unchanged: theorem common_graded_powers : CommonGradedPowersTarget := by at line 15432
+Unchanged: theorem common_formal_series : CommonFormalSeriesTarget := by at line 16604
+Original source zip: 9dc7611a4b63d71febf5d5e5498197f83dee6528d0194298baa83b9a19ae4d3c
+Unchanged Targets.lean: 54472d8924cb701c65e260c67b6a7a7df6897dc3f0d8435cb160b58709fda776
+Changed split files: 84 of 90 in the original LJW graph
+Merged: 82 + standalone: 8 ; audit modules: 21
+Excluded from original LJW graph: ['RawSigns', 'SeparatorSeed', 'SeparatorUniform']
+Aggregate SHA256: 4281614318e334115d061c7e35b769e4a855777a82f7cb3e11cdbf48e717bf35
+mathlib 56a005855ea17e0b0958f73ec801ae140b0a1679
+banLat 30589869a9000501f8381be64067356cc6a97af4
